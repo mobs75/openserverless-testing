@@ -24,7 +24,7 @@ then echo "SUCCESS: Spark master ready"
 else echo "FAIL: Spark master not ready" ; exit 1
 fi
 # Verify Spark workers are running
-WORKERS=$(kubectl -n nuvolaris get pods -l app=spark-worker --no-headers 2>/dev/null | grep Running | wc -l)
+WORKERS=$(kubectl -n nuvolaris get pods -l component=spark-worker --no-headers 2>/dev/null | grep Running | wc -l)
 if [ "$WORKERS" -ge 1 ]
 then echo "SUCCESS: $WORKERS Spark worker(s) running"
 else echo "FAIL: No Spark workers running" ; exit 1
