@@ -136,7 +136,13 @@ echo "#                                            #"
 echo "#          TESTING USER SEAWEEDFS $TYPE      #"
 echo "#                                            #"
 echo "##############################################"
-collect ./10-user-seaweedfs.sh $TYPE
+collect ./10-user-seaweedfs.sh
+echo "##############################################"
+echo "#                                            #"
+echo "#            TESTING SPARK $TYPE            #"
+echo "#                                            #"
+echo "##############################################"
+collect ./11-sys-spark.sh $TYPE
 
 echo "##############################################"
 echo "#                                            #"
